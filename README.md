@@ -110,7 +110,7 @@ The test images are not redistributed in this repository. Users should obtain th
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CAPS-PVO-Reversible-Data-Hiding.git
+git clone https://github.com/sureshsaripalle2004/CAPS-PVO-Reversible-Data-Hiding.git
 
 cd CAPS-PVO-Reversible-Data-Hiding
 ```
@@ -160,6 +160,3 @@ If you use this implementation in your research, please cite the associated rese
 
 A complete citation will be added after publication.
 
-## 13. License
-
-The licensing terms for this repository and its included materials are specified in the `LICENSE` file.
