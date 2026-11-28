@@ -146,13 +146,13 @@ For reproducibility:
 
 Results may vary if image inputs, implementation versions, or experimental configurations differ.
 
-## 11. Research Status
+## 11. Research Work
 
 This repository accompanies the research work titled:
 
 **Class-adaptive paired-pixel PVO with selective overflow handling for high-fidelity reversible data hiding.**
 
-The repository focuses on implementation and experimental reproducibility. It does not include the manuscript source files.
+The repository focuses on implementation and experimental reproducibility.
 
 ## 12. Citation
 
