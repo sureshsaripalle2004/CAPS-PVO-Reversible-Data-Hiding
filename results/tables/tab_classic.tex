@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{PSNR (dB) on classic images. Values of the compared methods are from Tables~3 and~4 of \cite{he2025adaptive}; best per row in bold. $\dagger$: two nested rounds. SSIM refers to CAPS-PVO.}
+\label{tab:classic}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llccccccccc@{}}
+\toprule
+Bits & Image & \cite{kong2022rsp} & \cite{xiang2022fec} & \cite{fan2022gmp} & \cite{chang2021hybrid} & \cite{he2021tmm} & \cite{zhang2020lpvo} & \cite{he2025adaptive} & CAPS-PVO & SSIM \\
+\midrule
+10k & Lena & 61.02 & 61.57 & 60.81 & 60.85 & 61.01 & 61.53 & \textbf{61.60} & 60.79 & 0.9993 \\
+10k & Boat & 58.83 & \textbf{59.58} & 58.73 & 58.94 & 58.78 & 59.30 & 59.57 & 58.79 & 0.9993 \\
+10k & Lake & 60.03 & 61.05 & 59.70 & 60.23 & 60.43 & 60.70 & \textbf{61.23} & 59.98 & 0.9992 \\
+\midrule
+20k & Lena & 57.18 & 57.70 & 57.14 & 57.12 & 57.34 & 57.66 & \textbf{57.85} & 56.88 & 0.9985 \\
+20k & Boat & 54.63 & 55.06 & 54.53 & 54.64 & 54.51 & 54.81 & \textbf{55.19} & 53.51\textsuperscript{$\dagger$} & 0.9976 \\
+20k & Lake & 54.96 & 55.80 & 54.92 & 55.42 & 55.41 & 55.47 & \textbf{56.26} & 54.79 & 0.9983 \\
+\bottomrule
+\end{tabular}
+\end{table}

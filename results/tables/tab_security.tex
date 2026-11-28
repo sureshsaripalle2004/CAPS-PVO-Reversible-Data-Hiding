@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Histogram KL divergence $D_{\mathrm{KL}}(h_{\mathrm{cover}}\,\|\,h_{\mathrm{marked}})$ and RS statistics (cover / marked; mask $[0,1,1,0]$, groups of four horizontal pixels) at 10{,}000 bits.}
+\label{tab:security}
+\footnotesize
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Image & $D_{\mathrm{KL}}$ & $R_M$ & $S_M$ & $R_{-M}$ & $S_{-M}$ \\
+\midrule
+Lena & $6.8\times10^{-5}$ & 0.3524 / 0.3470 & 0.2211 / 0.2275 & 0.3475 / 0.3470 & 0.2245 / 0.2269 \\
+kodim05 & $1.0\times10^{-4}$ & 0.3775 / 0.3743 & 0.2487 / 0.2527 & 0.3738 / 0.3693 & 0.2528 / 0.2580 \\
+kodim23 & $2.7\times10^{-5}$ & 0.4234 / 0.4208 & 0.1851 / 0.1873 & 0.4270 / 0.4250 & 0.1832 / 0.1848 \\
+kodim20 & $1.2\times10^{-4}$ & 0.5635 / 0.5568 & 0.1675 / 0.1670 & 0.5657 / 0.5595 & 0.1666 / 0.1657 \\
+\bottomrule
+\end{tabular}
+\end{table}

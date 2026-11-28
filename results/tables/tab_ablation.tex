@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Ablation: PSNR (dB) at 10{,}000 bits with components added one at a time (A--E), the full scheme with the global pre-shift of \cite{he2025adaptive} (E$^\ast$), and the value of \cite{he2025adaptive}. n/a: no value was obtained in the reproduction run.}
+\label{tab:ablation}
+\small
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Image & A & B & C & D & E & E$^\ast$ & \cite{he2025adaptive} \\
+\midrule
+Lena & 59.78 & 60.38 & 60.65 & 60.79 & 60.79 & 60.79 & 61.60 \\
+kodim05 & 64.51 & 64.53 & 64.54 & 64.82 & 65.06 & 64.06 & 63.66 \\
+kodim08 & 61.36 & 61.49 & 61.57 & 61.61 & 61.61 & 57.26 & 60.32 \\
+kodim13 & 59.57 & 59.67 & 59.73 & 59.79 & 59.79 & 56.95 & 59.50 \\
+kodim20 & 66.45 & 66.71 & 66.71 & 67.73 & 68.32 & n/a & 55.57 \\
+kodim23 & 64.93 & 65.52 & 65.55 & 65.79 & 66.28 & 64.41 & 64.82 \\
+\bottomrule
+\end{tabular}
+\end{table}
